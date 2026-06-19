@@ -1,0 +1,17 @@
+# виртуальное окружение
+.venv/
+venv/
+env/
+
+# вывод парсера
+output/
+*.json
+
+# кэш Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# VS Code
+.vscode/
